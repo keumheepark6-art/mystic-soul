@@ -1,0 +1,8 @@
+{
+  "name": "Tarot Soul Number",
+  "description": "Calculate and interpret your Tarot Soul Number and Birth Card with personalized AI readings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
